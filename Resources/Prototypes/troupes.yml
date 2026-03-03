@@ -1,0 +1,10 @@
+- type: troupe
+  id: Village
+  masks:
+  - Villager
+  - Seer
+
+- type: troupe
+  id: Werewolf
+  masks:
+  - Werewolf

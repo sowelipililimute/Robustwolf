@@ -1,0 +1,11 @@
+- type: mask
+  id: Villager
+  emoji: 🧑
+
+- type: mask
+  id: Seer
+  emoji: 🔮
+
+- type: mask
+  id: Werewolf
+  emoji: 🐺

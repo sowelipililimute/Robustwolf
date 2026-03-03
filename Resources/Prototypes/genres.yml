@@ -1,0 +1,5 @@
+- type: genre
+  id: Mappo
+  troupes:
+  - Villager
+  - Werewolf
